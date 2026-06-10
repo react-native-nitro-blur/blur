@@ -16,7 +16,17 @@
   },
   "keywords": [
     "react-native",
-    "react-native-nitro-blur"
+    "react-native-nitro-blur",
+    "nitro",
+    "nitro-modules",
+    "blur",
+    "blurview",
+    "backdrop-filter",
+    "glassmorphism",
+    "ui",
+    "performance",
+    "ios",
+    "android"
   ],
   "files": [
     "src",
@@ -42,11 +52,18 @@
   "workspaces": [
     "example"
   ],
-  "repository": "https://github.com/rutvik24/react-native-nitro-blur.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/react-native-nitro-blur/blur.git"
+  },
   "author": "rutvik24",
   "license": "MIT",
-  "bugs": "https://github.com/rutvik24/react-native-nitro-blur/issues",
-  "homepage": "https://github.com/rutvik24/react-native-nitro-blur#readme",
+  "bugs": {
+    "url": "https://github.com/react-native-nitro-blur/blur/issues"
+  },
+  "homepage": {
+    "url": "https://github.com/react-native-nitro-blur/blur#readme"
+  },
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"

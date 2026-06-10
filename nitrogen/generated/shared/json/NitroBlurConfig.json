@@ -1,0 +1,10 @@
+{
+  "uiViewClassName": "NitroBlur",
+  "supportsRawText": false,
+  "bubblingEventTypes": {},
+  "directEventTypes": {},
+  "validAttributes": {
+    "isRed": true,
+    "hybridRef": true
+  }
+}
